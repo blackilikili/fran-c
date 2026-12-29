@@ -23,7 +23,7 @@ RULES FOR THE PARTS YOU KEEP:
 
 FRAMING: Scale the video so it completely fills the 9:16 frame with no black bars, with the speaker's face centred.
 
-Do not add music, transitions, effects or captions.
+Do not add music, transitions or effects.
 ```
 
 ✅ **Check:** the timeline shows one long piece per part, not lots of small ones. It sounds like a normal conversation.
@@ -33,31 +33,19 @@ Do not add music, transitions, effects or captions.
 ## 2. Style add-ons (send after the cut is approved)
 
 ### Natural
-No add-on. Add captions by hand: Captions → Auto captions → **Identify filler words OFF** → Generate.
+No add-on.
 
 ### Enhanced
 ```
 Add a soft, calm background music track (acoustic or light corporate, no vocals) under the whole video at about -30 dB, so the speaker is always clear. Fade it in over 1 second and out over 2 seconds. Do not change anything else.
 ```
-Then captions by hand (filler words OFF) and on-screen text for the key points.
+Then on-screen text for the key points.
 
 ### Branded / Promo
 The Enhanced add-on, plus by hand: name strap (0:01–0:05), logo in the corner (about 10%, 70% opacity, top left), hook text image (0:00–0:03), and the end card at the end with the music extended under it.
 
 ### Feature
 The Branded add-on. Multiple source clips: add each clip after the previous one and send a separate base prompt for it, starting "Only edit the last clip on the timeline. Leave the clips before it exactly as they are."
-
----
-
-## 3. Captions prompt (optional, uses credits; doing it by hand is free)
-
-```
-Delete all the current captions and create new captions for the whole video so they match what the speaker says now.
-Style: bold white text in capital letters with a black outline. Place them about two-thirds of the way down the frame, below the chin, and keep them out of the top and bottom edges.
-Write the client's name as "[Name]".
-Leave out filler words like um and uh in the caption text, but keep the timing in sync with the voice.
-Maximum two short lines on screen at a time. Do not put captions over the end card. Do not change anything else.
-```
 
 ---
 
